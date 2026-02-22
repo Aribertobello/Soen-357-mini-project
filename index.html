@@ -4,22 +4,559 @@
   <meta charset="UTF-8" />
   <title>SOEN 357 – Mini Project</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="index.css" />
 </head>
 <body>
   <main>
-    <h1>SOEN 357 – Mini Project</h1>
-    <p>
-      This page presents the design process, prototype, and report
-      for the SOEN 357 Mini Project.
-    </p>
-
+    <h1>SOEN 357 – Mini Project Case Study - Ariberto Bello Veras</h1>
     <div class="links">
-      <a href="report.pdf" target="_blank">📄 View Report (PDF)</a>
+      <a href="report.pdf" target="_blank">Report PDF</a>
       <a href="https://www.figma.com/proto/78IabfiL4E9llsMZaRJUAx/SOEN-357---MiniProject?node-id=8-70&t=i658vlZbkfN33brP-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A70" target="_blank">
-        Open Interactive Prototype
+        Figma Prototype
       </a>
     </div>
+    <hr class="section-break">
+    <h2>
+      Project Description and Introduction
+    </h2>
+    <p>
+      Living with a chronic condition is already a tough task for most, 
+      especially while managing other problems that come with busy the adult life. 
+      These conditions mean that individuals must commit a big portion of their time  
+      managing commitments and habit changes, such as medication schedules and frequent 
+      medical appointments, which increases the burden of these already overloaded individuals. 
+      But, missing an appointment or a medication alarm can severely worsen their condition, 
+      further increasing this burden. This is why we've been asked to develop an App that can 
+      support these individuals in their management of these responsibilities, and remove some 
+      of the headaches that come with managing their health related commitements.
+    </p>
+    <hr>
+    <p>
+      While many mobile health applications exist, most of these solutions fail to adequately address the needs of specific users. This project explores the design of a mobile health companion application aimed at helping individuals with chronic health conditions manage medications and doctor appointments more effectively, by directly addressing user wants and needs through research.
+    </p>
+    <hr>
+    <p>
+      To build this app, a research-centered design process was followed in order to adequately design the User Interface and provide a worthwhile user experience to those who use the app. Primary research was conducted through surveys with individuals managing chronic conditions or caregiving responsibilities. Then, secondary research was conducted into user satisfaction and accessibility in existing health applications. Data from the research was used in the creation of user personas, journey maps, and wireframes, in order to guide the development of our app, to make sure it is accessible, simple, familiar, and easy to use.
+    </p>
+    <hr class="section-break">
+    <h2>
+      Research Approach and Results
+    </h2>
+    <h3>
+      User Research
+    </h3>
+    <h4>
+      Preliminary Research
+    </h4>
+    <p>
+      The first step in terms of research was to gain demographic insights on the potential userbase. In our case, we have been asked to design a website for people with chronic illnesses. So first, we looked at what preliminary insight can be gained by considering the demographic of people with chronic illnesses as a whole.
+    </p>
+    <p>
+      It is fairly common knowledge that the probability of suffering from a chronic illness increases as you age. It is also common knowledge that older individuals tend to be less comfortable with technology. This has big implications for our app since our target audience is also the audience that may be least comfortable with using an app to begin with.
+    </p>
+    <hr>
+    <h4>
+      Research Goals
+    </h4>
+    <p>
+      The goal of the research phase was to better understand the challenges faced by individuals managing chronic health conditions, as well as caregivers supporting others. Specifically, the research aimed to identify difficulties related to medication adherence, appointment management, technology usage, and emotional stress associated with long-term health management.
+    </p>
+    <hr>
+    <h4>
+      Survey
+    </h4>
+    <p>
+      Primary research was conducted through a structured survey distributed to individuals either living with chronic conditions or acting as caregivers. The survey consisted primarily of yes/no questions and 1–10 scale questions in order to identify patterns and trends within a small sample size. But one open-ended question was included at the end of the survey. There were 11 participants, and they were all members of my extended family who suffer from chronic illnesses or are caregivers of people with chronic illnesses. Their names and diagnoses have been kept private for privacy reasons. The original survey questions were in Spanish but have been translated into English for the report.
+    </p>
+        <hr>
+
+    <h4>
+      Survey Questions
+    </h4>
+
+    <ol>
+      <li>Do you manage your own chronic condition?</li>
+      <li>How many medications are taken daily?</li>
+      <li>Do you ever forget to take (or give) medication?</li>
+      <li>On a scale of 1–10, how difficult is it to manage medication schedules?</li>
+      <li>Do you use reminders (phone alarm, pill organizer, app)?</li>
+      <li>If yes, how effective are your current reminders? (1 = not effective at all, 10 = extremely effective)</li>
+      <li>Have you ever missed or nearly missed a doctor’s appointment?</li>
+      <li>On a scale of 1–10, how stressful is managing appointments? (1 = not stressful, 10 = very stressful)</li>
+      <li>On a scale of 1–10, how comfortable are you using smartphone apps? (1 = not comfortable, 10 = very comfortable)</li>
+      <li>Would you use a mobile app to manage medications and appointments if it were simple?</li>
+      <li>What phone app are you most familiar with?</li>
+    </ol>
+
+    <hr>
+
+    <h4>
+      Survey Results
+    </h4>
+
+    <p>
+      these were the results:
+    </p>
+
+    <table border="1" cellpadding="8">
+      <thead>
+        <tr>
+          <th>participent</th>
+          <th>q1</th>
+          <th>q2</th>
+          <th>q3</th>
+          <th>q4</th>
+          <th>q5</th>
+          <th>q6</th>
+          <th>q7</th>
+          <th>q8</th>
+          <th>q9</th>
+          <th>q10</th>
+          <th>q11</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>y</td><td>1-3</td><td>y</td><td>5</td><td>n</td><td>n/a</td><td>y</td><td>2</td><td>6</td><td>y</td><td>whatsapp</td></tr>
+        <tr><td>2</td><td>y</td><td>1-3</td><td>y</td><td>6</td><td>n</td><td>n/a</td><td>y</td><td>3</td><td>4</td><td>y</td><td>whatsapp</td></tr>
+        <tr><td>3</td><td>y</td><td>0</td><td>y</td><td>1</td><td>n</td><td>n/a</td><td>y</td><td>7</td><td>2</td><td>y</td><td>youtube</td></tr>
+        <tr><td>4</td><td>y</td><td>4+</td><td>n</td><td>3</td><td>y</td><td>5</td><td>y</td><td>2</td><td>8</td><td>y</td><td>whatsapp</td></tr>
+        <tr><td>5</td><td>n</td><td>4+</td><td>y</td><td>4</td><td>y</td><td>7</td><td>y</td><td>8</td><td>6</td><td>y</td><td>facebook</td></tr>
+        <tr><td>6</td><td>y</td><td>0</td><td>y</td><td>1</td><td>n</td><td>n/a</td><td>y</td><td>3</td><td>4</td><td>y</td><td>whatsapp</td></tr>
+        <tr><td>7</td><td>y</td><td>4+</td><td>y</td><td>6</td><td>n</td><td>n/a</td><td>y</td><td>3</td><td>7</td><td>n</td><td>whatsapp</td></tr>
+        <tr><td>8</td><td>n</td><td>1-3</td><td>y</td><td>3</td><td>n</td><td>n/a</td><td>y</td><td>7</td><td>8</td><td>y</td><td>whatsapp</td></tr>
+        <tr><td>9</td><td>y</td><td>4+</td><td>n</td><td>2</td><td>n</td><td>n/a</td><td>y</td><td>4</td><td>2</td><td>n</td><td>no answer</td></tr>
+        <tr><td>10</td><td>n</td><td>4+</td><td>y</td><td>2</td><td>y</td><td>y</td><td>y</td><td>6</td><td>8</td><td>n</td><td>facebook</td></tr>
+        <tr><td>11</td><td>y</td><td>1-3</td><td>y</td><td>5</td><td>n</td><td>n/a</td><td>y</td><td>8</td><td>6</td><td>y</td><td>facebook</td></tr>
+      </tbody>
+    </table>
+
+    <p>
+      (y: Yes, n: No) 
+    </p>
+
+    <hr>
+
+    <h4>
+      Key insights from the survey
+    </h4>
+
+    <p>
+      The survey revealed that people who already use a reminder app are more technologically knowledgeable than those who don't.
+      The average rating for technological familiarity was 6.67 for those who use an app, whereas it was only 4.875 for those who don't.
+      This means their mey be a technological barrier to entry for this kind of app. Our app should aim to lower that barrier and make its
+      functionality accessible to people who wouldn't have considered this solution before.
+    </p>
+
+    <p>
+      As discussed previously, people with chronic health complications tend to be less adept with technology, and the survey backs this up,
+      with 50% of people who manage their own conditions scoring less than 5 in technological knowledge. But this survey also revealed key
+      insights as to what technology these people are most familiar with. More than 50% of all respondents said WhatsApp was the app they were
+      most familiar with. With this knowledge, we can design our app by borrowing some familiar design choices from the WhatsApp app.
+    </p>
+
+    <p>
+      Finally, the survey shows that caregivers are less likely be uncomfortable with smartphone apps, with the average score for them being 7.33.
+      But they are the most stressed with appointments; their average stress score was 7 vs 4 for those who do not have caregivers.
+    </p>
+
+    <hr>
+
+    <h3>
+      Secondary Research
+    </h3>
+
+    <p>
+      In addition to the survey, secondary research was conducted by reviewing existing health management applications and publicly available
+      research on medication adherence and accessibility challenges in digital health tools.
+    </p>
+
+    <p>
+      First, we looked at MyTherapy, which is a medicine and pill reminder app. Though it had a relatively high average rating of 4.6 on the
+      Google Play Store, we found many users with big issues with the app.
+    </p>
+
+    <p>
+      These are the notable things we found:
+    </p>
+
+    <img src="" alt="">    
+    <p>
+      In both these cases, we see a clear frustration with the UX, more specifically with how difficult it is to manage. The users want the app
+      to be more user-friendly and less complicated when selecting pills/medicine. Our app will make sure that the medication selection process
+      is intuitive and natural. We want our UI to tap into the fast and unconscious part of the brain.
+    </p>
+
+    <hr class="section-break">
+
+    <h2>
+      Personas
+    </h2>
+    
+    <p>
+      The data gathered in the survey and the user reviews culminated into the following 2 personas:
+    </p>
+    <h3>
+      Persona 1: The Elder with a Chronic Condition
+    </h3>
+
+    <p>
+      <strong>Name:</strong> Juanita Benitez<br>
+      <strong>Age:</strong> 67<br>
+      <strong>Occupation:</strong> Retiree<br>
+      <strong>Location:</strong> Mexico City, MX<br>
+      <strong>Archetype:</strong> friendly grandma
+    </p>
+
+    <p>
+      <strong>Bio:</strong><br>
+      Juanita lives independently and manages a long-term health condition that requires daily medication and regular doctor appointments.
+      She has been doing this for years and relies mostly on routines she has built over time. Although she owns a smartphone, she uses it only
+      to talk to family.
+    </p>
+
+    <p>
+      she takes 1–3 medications daily, and occasionally forgets to take medication on time (a few times a week). She Does not use digital reminder
+      apps and always keeps up with her medical appointment schedule but wouldn't be opposed to using a tool to help her with managing them.
+      she has Low technological confidence Rates smartphone comfort very low (1–3 range) Mostly uses WhatsApp to communicate with family.
+      Avoids installing new apps unless absolutely necessary, she often needs family memebers assistance when using a phone.
+    </p>
+
+    <p>
+      <strong>Personality:</strong><br>
+      very friendly, outspoken, and extroverted
+    </p>
+
+    <p>
+      <strong>Goals</strong>
+    </p>
+    <ul>
+      <li>Avoid forgetting medication</li>
+      <li>Reduce stress around appointments</li>
+      <li>Have clear, simple reminders</li>
+      <li>Avoid complex setup or learning curves</li>
+    </ul>
+
+    <p>
+      <strong>Frustrations</strong>
+    </p>
+    <ul>
+      <li>Feels overwhelmed by most technology</li>
+      <li>Small text and cluttered screens are difficult to use</li>
+      <li>Afraid of “messing something up”</li>
+    </ul>
+
+    <p>
+      <strong>Needs</strong>
+    </p>
+    <ul>
+      <li>Large buttons</li>
+      <li>Minimal screens</li>
+      <li>Clear language and straightforward Design</li>
+    </ul>
+
+    <p>
+      <strong>quote</strong><br>
+      “I want to know what medication or appointment I have today without a headache.”
+    </p>
+
+    <hr>
+
+    <h3>
+      Persona 1: Stressed Full Time adult
+    </h3>
+
+    <p>
+      <strong>Name:</strong> Alex Lee<br>
+      <strong>Age:</strong> 42<br>
+      <strong>occupation:</strong> Electrician<br>
+      <strong>Location:</strong> Seattle, WA<br>
+      <strong>Archetype:</strong> stressed full-time working adult
+    </p>
+
+    <p>
+      <strong>Bio:</strong><br>
+      Alex is a Caregiver for a parent with a chronic condition. He balances a full-time job and family life while helping manage a parent’s
+      medication and medical appointments. He is comfortable with technology and already uses apps to stay organized, but the emotional
+      responsibility of caregiving makes scheduling stressful.
+    </p>
+
+    <p>
+      Manages 4+ medications for someone else, Uses reminders and calendar tools, Still reports high appointment stress, Often juggles rescheduling,
+      transportation, and follow-ups High comfort with smartphone apps, Uses reminder apps and calendars, but is very frustrated when using them,
+      as he finds them too comlicated. Familiar with WhatsApp, Facebook, and similar apps,
+    </p>
+
+    <p>
+      <strong>Goals</strong>
+    </p>
+    <ul>
+      <li>Centralize medication and appointment tracking</li>
+      <li>Reduce mental load</li>
+      <li>Quickly check “what’s next”</li>
+      <li>Ensure nothing is missed</li>
+    </ul>
+
+    <p>
+      <strong>Frustrations</strong>
+    </p>
+    <ul>
+      <li>Too much clutter in apps that divert his focus.</li>
+      <li>No clear overview of upcoming obligations.</li>
+      <li>fears forgetting to properly care for his parent.</li>
+      <li>Stress that comes from responsibility</li>
+      <li>Doesn’t want complex tracking</li>
+    </ul>
+
+    <p>
+      <strong>needs</strong>
+    </p>
+    <ol>
+      <li>Smart reminders</li>
+      <li>Quick confirmation tap</li>
+      <li>Minimal data entry</li>
+    </ol>
+
+    <p>
+      <strong>Quote</strong><br>
+      “I want a quick and clear overview of upcoming meds and appointments, so I don’t forget anything.”
+    </p>
+
+
+    <hr class="section-break">
+    <h2>
+      User Journey Map and Flow Chart
+    </h2>
+
+    <p>
+      <strong>User Journey Map 1:</strong> Juanita Benitez - Wants to add a new medication to her reminders
+    </p>
+
+    <p>
+      <strong>User Journey Map 2:</strong> Alex Lee - Wants to quiclkly check his parent’s next doctor appoinments before he starts his busy day.
+    </p>
+
+    <hr class="section-break">
+
+    <h2>
+      wireframes and prototypes
+    </h2>
+
+    <h3>
+      preliminary sketches:
+    </h3>
+
+    <p>
+      Figure 1: Home Page
+    </p>
+
+    <p>
+      Figure 2: Appoinments menu
+    </p>
+
+    <p>
+      Figure 3: Medications menu
+    </p>
+
+    <hr>
+
+    <h3>
+      Flow Chart:
+    </h3>
+
+    <p>
+      Clickable Prototype:
+      <a href="https://www.figma.com/proto/78IabfiL4E9llsMZaRJUAx/SOEN-357---MiniProject?node-id=8-70&t=i658vlZbkfN33brP-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A70" target="_blank">
+        click here
+      </a>
+    </p>
+
+    <hr class="section-break">
+
+    <h2>
+      Usability Testing
+    </h2>
+
+    <p>
+      Though our app is guided by user research, this alone is not sufficient. Our prototype should be tested and evaluated by our users with
+      specific and quantifiable evaluation criteria. We need our app to satisfy all 6 of the following usability criteria:
+      Effectiveness, Efficiency, Safety, Utility, Learnability, Memorability
+    </p>
+
+    <p>
+      The following describes the potential testing methods we would use to effectively measure the latter.
+    </p>
+
+    <hr>
+
+    <h3>
+      Effectiveness
+    </h3>
+
+    <p>
+      Effectiveness measures whether users are able to successfully complete their intended tasks using the application. In order to evaluate
+      effectiveness, users would be asked to complete a task, such as adding a new medication reminder to the app. Errors and failed attempts
+      would be noted. A high completion rate would indicate that the interface effectively supports users in achieving their goals.
+    </p>
+
+    <hr>
+
+    <h3>
+      Efficiency
+    </h3>
+
+    <p>
+      Efficiency focuses on how quickly and easily users can complete tasks once they understand the interface. During usability testing sessions,
+      the time required to complete each core task would be measured and compared across participants. The number of interactions (taps or screens
+      visited) required to complete each task would also be recorded. Lower task completion times and fewer unnecessary interactions would suggest
+      that the interface supports efficient task execution.
+    </p>
+
+    <hr>
+
+    <h3>
+      Safety
+    </h3>
+
+    <p>
+      To evaluate safety, we would ask users to perform a task on the app and record how many times users accidentally navigate to incorrect
+      sections of the app, close the app or enter invalid data into the app. Particular attention would be given to confirmation actions and
+      clarity of feedback. Low amounts of critical user mistakes when using the app would mean that the interface passes the safety criteria.
+    </p>
+
+    <hr>
+
+    <h3>
+      Utility
+    </h3>
+
+    <p>
+      Utility measures whether the application provides the features users actually need to support their goals. This is more difficult to test
+      numerically, so we would test it in a more qualitative fashion. We would ask users, after having completed using the app for a short while,
+      whether the available features were sufficient to manage medications and appointments. This Feedback would then be turned into numerical
+      data, which can be used for assessing the utility of the app.
+    </p>
+
+    <hr>
+
+    <h3>
+      Learnability
+    </h3>
+
+    <p>
+      Learnability evaluates how easily new users can understand and begin using the application without prior instruction. To measure
+      learnability, first-time users would be observed while completing tasks without guidance. The number of questions asked, visible hesitation,
+      and initial errors would be recorded. If a low number of users complete the tasks successfully without any recorded hesitation, that would
+      demonstrate strong learnability.
+    </p>
+
+    <hr>
+
+    <h3>
+      Memorability
+    </h3>
+
+    <p>
+      Memorability refers to how easily users can return to the application after a period of non-use and still perform tasks without relearning
+      the interface. To evaluate memorability, we would show participants a couple of tasks. And after a short delay, we would ask them to redo
+      those tasks without guidance. Performance during this second session would be recorded, focusing on task completion time and error rates.
+      Minimal errors would indicate that the interface is easy to remember.
+    </p>
+
+    <hr class="section-break">
+
+    <h2>
+      Reflection
+    </h2>
+
+    <p>
+      This project demostrated how research and data guide desing decisions, and the importance of grounding design decisions in real user data
+      rather than trends or templates. Before starting the project it seemed that the biggest problem for users would be scheduling and reminders.
+      However, The survey results,a nd the secondary researched revealed that the issue is much deeper. It is shaped by users’ technological
+      comfort, emotional stress, and their need to do what they want to do fast and effectively.
+    </p>
+
+    <hr>
+
+    <h3>
+      Insights
+    </h3>
+
+    <p>
+      One of the most significant insights was the clear difference between self-managing patients and caregivers. While caregivers reported
+      higher technological familiarity and were more likely to use reminder applications, they also experienced the highest levels of stress
+      related to appointments. Conversely, individuals managing their own chronic conditions were generally less comfortable with smartphone apps
+      and less likely to use existing digital solutions, despite still facing difficulties with medication adherence and appointment management.
+      This distinction directly influenced the creation of two separate personas and reinforced the need to design an interface that supports
+      both user groups without overwhelming either.
+    </p>
+
+    <p>
+      Another key takeaway was the existence of a technological barrier to entry. Survey data showed that users who already relied on reminder
+      apps were significantly more technologically confident than those who did not. This reinforced the idea that simply adding more features
+      does not necessarily solve the problem; instead, accessibility and familiarity play a crucial role. As a result, the design intentionally
+      prioritizes simplicity, minimal configuration, and clear visual hierarchy. Borrowing familiar interaction patterns from widely used
+      applications such as WhatsApp was a deliberate choice to reduce cognitive load and help less tech-savvy users feel comfortable navigating
+      the app.
+    </p>
+
+    <hr>
+
+    <h3>
+      Design Choices
+    </h3>
+
+    <p>
+      One of the Largest design choices was to place the navigation bar at the bottom. This is to mimic many of the common phone apps such as
+      whatsapp, which was the most common response for the app respondants are most familiar with. Keeping this similar desgin adds a layer of
+      familiarity to our app which is of the upmost importance because of the fact people who have chronic health issues tend to be older and less
+      familiar with using phones.
+    </p>
+
+    <p>
+      Figure 4: whats app UI, courtesy: wabetainfo
+    </p>
+
+    <p>
+      Additionally, The app was made to have very few buttons and inputs, and of the inputs that were included, they were made very large and
+      clear. This was very important because this was one of the most common needs found in our user research. Whether it was an existing health
+      app user complaining about how complicated the UI is, or a stressed out adult, who wants clear and fast instructions, the need for simple,
+      straighforward components was a crucial part of our final design.
+    </p>
+
+    <p>
+      Finally, The use of high contrast colors thoughout the app’s UI was made deliberately to further increase accessibility. As was seen in the
+      user research, the deomgraphic for people who could use our app, is very broad. To ensure that the app is available for use for this wide
+      range of people this was a necessary design choice. The App is mostly uses white and black because those are the most easily distinguishable
+      shades. As far as accent colors, the App uses green because itis physiologically the most visible to human eyes.
+    </p>
+
+    <hr class="section-break">
+
+    <h2>
+      Conclusion
+    </h2>
+
+    <p>
+      Overall, this project demonstrated how user research, personas, and prototyping work together to inform thoughtful design decisions. It
+      reinforced that effective UX design is not about building feature-rich solutions, but about carefully balancing user needs, technological
+      constraints, and emotional factors to create an experience that is both approachable and meaningful.
+    </p>
+
+    <hr>
+
+    <h2>
+      Works Cited
+    </h2>
+
+    <p>
+      MyTherapy. “Meds & Pill Reminder MyTherapy.” Google.com, 2021, play.google.com/store/apps/details?id=eu.smartpatient.mytherapy&hl=en_CA&pli=1.
+      Accessed 22 Feb. 2026.
+    </p>
+
+    <p>
+      WABetaInfo. “WhatsApp Beta for IOS 25.3.10.76: What’s New? | WABetaInfo.” WABetaInfo, 18 Feb. 2025,
+      wabetainfo.com/whatsapp-beta-for-ios-25-3-10-76-whats-new/. Accessed 22 Feb. 2026.
+    </p>
   </main>
 </body>
 </html>
